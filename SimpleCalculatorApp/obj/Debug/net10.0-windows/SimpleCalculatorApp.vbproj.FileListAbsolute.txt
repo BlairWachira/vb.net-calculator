@@ -1,0 +1,16 @@
+C:\Users\user\source\repos\SimpleCalculatorApp\SimpleCalculatorApp\bin\Debug\net10.0-windows\SimpleCalculatorApp.exe
+C:\Users\user\source\repos\SimpleCalculatorApp\SimpleCalculatorApp\bin\Debug\net10.0-windows\SimpleCalculatorApp.deps.json
+C:\Users\user\source\repos\SimpleCalculatorApp\SimpleCalculatorApp\bin\Debug\net10.0-windows\SimpleCalculatorApp.runtimeconfig.json
+C:\Users\user\source\repos\SimpleCalculatorApp\SimpleCalculatorApp\bin\Debug\net10.0-windows\SimpleCalculatorApp.dll
+C:\Users\user\source\repos\SimpleCalculatorApp\SimpleCalculatorApp\bin\Debug\net10.0-windows\SimpleCalculatorApp.pdb
+C:\Users\user\source\repos\SimpleCalculatorApp\SimpleCalculatorApp\obj\Debug\net10.0-windows\SimpleCalculatorApp.Form1.resources
+C:\Users\user\source\repos\SimpleCalculatorApp\SimpleCalculatorApp\obj\Debug\net10.0-windows\SimpleCalculatorApp.vbproj.GenerateResource.cache
+C:\Users\user\source\repos\SimpleCalculatorApp\SimpleCalculatorApp\obj\Debug\net10.0-windows\SimpleCalculatorApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\source\repos\SimpleCalculatorApp\SimpleCalculatorApp\obj\Debug\net10.0-windows\SimpleCalculatorApp.AssemblyInfoInputs.cache
+C:\Users\user\source\repos\SimpleCalculatorApp\SimpleCalculatorApp\obj\Debug\net10.0-windows\SimpleCalculatorApp.AssemblyInfo.vb
+C:\Users\user\source\repos\SimpleCalculatorApp\SimpleCalculatorApp\obj\Debug\net10.0-windows\SimpleCalculatorApp.vbproj.CoreCompileInputs.cache
+C:\Users\user\source\repos\SimpleCalculatorApp\SimpleCalculatorApp\obj\Debug\net10.0-windows\SimpleCalculatorApp.dll
+C:\Users\user\source\repos\SimpleCalculatorApp\SimpleCalculatorApp\obj\Debug\net10.0-windows\refint\SimpleCalculatorApp.dll
+C:\Users\user\source\repos\SimpleCalculatorApp\SimpleCalculatorApp\obj\Debug\net10.0-windows\SimpleCalculatorApp.pdb
+C:\Users\user\source\repos\SimpleCalculatorApp\SimpleCalculatorApp\obj\Debug\net10.0-windows\SimpleCalculatorApp.genruntimeconfig.cache
+C:\Users\user\source\repos\SimpleCalculatorApp\SimpleCalculatorApp\obj\Debug\net10.0-windows\ref\SimpleCalculatorApp.dll
